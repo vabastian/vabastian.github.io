@@ -13,6 +13,7 @@
     <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Datafolio — strona główna">
         <span class="brand-mark" aria-hidden="true">d.</span>
@@ -39,11 +40,13 @@
           <div class="hero-meta"><span>POWER BI</span><i></i><span>SQL</span><i></i><span>JASPERREPORTS</span></div>
         </div>
         <div class="hero-visual" aria-label="Ilustracja analizy danych">
+          <div class="insight-chip" aria-hidden="true"><span></span> INSIGHT DETECTED <b>↗</b></div>
           <div class="visual-topline"><span>INSIGHT / 001</span><span class="live"><i></i> ANALIZA W TOKU</span></div>
           <div class="visual-heading">Z chaosu<br>do <span>klarowności.</span></div>
           <div class="chart-label"><span>TREND / PODGLĄD</span><span class="chart-change">↗ WZROST</span></div>
           <div class="chart">
             <div class="chart-grid"><span>100</span><span>75</span><span>50</span><span>25</span></div>
+            <span class="chart-scan" aria-hidden="true"></span>
             <svg viewBox="0 0 440 150" role="img" aria-label="Rosnący trend na wykresie">
               <defs>
                 <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
@@ -52,7 +55,7 @@
                 </linearGradient>
               </defs>
               <path class="chart-area" d="M0 126 C36 115 38 92 76 101 S125 112 149 76 S195 91 218 63 S267 78 290 47 S333 67 358 35 S406 47 440 12 V150 H0Z"/>
-              <path class="chart-line" d="M0 126 C36 115 38 92 76 101 S125 112 149 76 S195 91 218 63 S267 78 290 47 S333 67 358 35 S406 47 440 12"/>
+              <path class="chart-line" pathLength="1" d="M0 126 C36 115 38 92 76 101 S125 112 149 76 S195 91 218 63 S267 78 290 47 S333 67 358 35 S406 47 440 12"/>
               <circle cx="358" cy="35" r="5" class="chart-point"/>
             </svg>
           </div>
@@ -71,6 +74,17 @@
           <div class="metric"><strong id="tool-count">—</strong><span>NARZĘDZIA</span></div>
           <div class="metric-note">Każdy projekt to<br>nowa perspektywa <span>↗</span></div>
         </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Proces analizy danych">
+        <span class="signal-caption">OD DANYCH DO DECYZJI</span>
+        <div class="ticker-window">
+          <div class="ticker-track">
+            <div class="ticker-set"><span>RAW DATA</span><b>✳</b><span>SQL / TRANSFORM</span><b>✳</b><span>FIND THE SIGNAL</span><b>✳</b><span>VISUALIZE</span><b>✳</b><span>MAKE AN IMPACT</span><b>✳</b></div>
+            <div class="ticker-set" aria-hidden="true"><span>RAW DATA</span><b>✳</b><span>SQL / TRANSFORM</span><b>✳</b><span>FIND THE SIGNAL</span><b>✳</b><span>VISUALIZE</span><b>✳</b><span>MAKE AN IMPACT</span><b>✳</b></div>
+          </div>
+        </div>
+        <span class="signal-index">PIPELINE / 01—05</span>
       </section>
 
       <section class="projects-section page-width" id="projekty">
