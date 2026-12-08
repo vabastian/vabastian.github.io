@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101412">
+    <meta name="description" content="Portfolio analityka danych — Power BI, SQL i analityka biznesowa.">
+    <title>Data & BI — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Datafolio — strona główna">
+        <span class="brand-mark" aria-hidden="true">d.</span>
+        <span>data<span class="brand-light">folio</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="#projekty">Projekty</a>
+        <a href="#o-mnie">O mnie</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="header-cta" href="#kontakt">Porozmawiajmy <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> DATA ANALYST <span class="eyebrow-divider">/</span> BI & INSIGHTS</div>
+          <h1>Dane mają sens.<br>Pomagam go <span class="highlight">odkryć.</span></h1>
+          <p class="hero-description">Łączę analityczne myślenie z narzędziami BI, żeby zamieniać złożone dane w decyzje, które naprawdę robią różnicę.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projekty">Zobacz projekty <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#o-mnie">Poznaj mnie <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span>POWER BI</span><i></i><span>SQL</span><i></i><span>JASPERREPORTS</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustracja analizy danych">
+          <div class="visual-topline"><span>INSIGHT / 001</span><span class="live"><i></i> ANALIZA W TOKU</span></div>
+          <div class="visual-heading">Z chaosu<br>do <span>klarowności.</span></div>
+          <div class="chart-label"><span>TREND / PODGLĄD</span><span class="chart-change">↗ WZROST</span></div>
+          <div class="chart">
+            <div class="chart-grid"><span>100</span><span>75</span><span>50</span><span>25</span></div>
+            <svg viewBox="0 0 440 150" role="img" aria-label="Rosnący trend na wykresie">
+              <defs>
+                <linearGradient id="area" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#c5f36b" stop-opacity=".24"/>
+                  <stop offset="100%" stop-color="#c5f36b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path class="chart-area" d="M0 126 C36 115 38 92 76 101 S125 112 149 76 S195 91 218 63 S267 78 290 47 S333 67 358 35 S406 47 440 12 V150 H0Z"/>
+              <path class="chart-line" d="M0 126 C36 115 38 92 76 101 S125 112 149 76 S195 91 218 63 S267 78 290 47 S333 67 358 35 S406 47 440 12"/>
+              <circle cx="358" cy="35" r="5" class="chart-point"/>
+            </svg>
+          </div>
+          <div class="chart-months"><span>STY</span><span>MAR</span><span>MAJ</span><span>LIP</span><span>WRZ</span><span>LIS</span></div>
+          <div class="visual-bottom"><span>Każdy dobry wgląd zaczyna się od dobrego pytania.</span><span>✳</span></div>
+          <span class="visual-index">FIG. 01 — DATA IN MOTION</span>
+        </div>
+        <div class="hero-index">01 <span>/</span> 04</div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Podsumowanie portfolio">
+        <div class="page-width metrics-inner">
+          <div class="metric-intro">LICZBY MÓWIĄ SAME<br><span>O PROJEKTACH</span></div>
+          <div class="metric"><strong id="project-count">—</strong><span>PROJEKTY</span></div>
+          <div class="metric"><strong id="category-count">—</strong><span>OBSZARY</span></div>
+          <div class="metric"><strong id="tool-count">—</strong><span>NARZĘDZIA</span></div>
+          <div class="metric-note">Każdy projekt to<br>nowa perspektywa <span>↗</span></div>
+        </div>
+      </section>
+
+      <section class="projects-section page-width" id="projekty">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="section-number">01</span> WYBRANE REALIZACJE</div>
+            <h2>Projekty<span class="heading-dot">.</span></h2>
+          </div>
+          <p>Od surowych danych do rozwiązań, które<br class="desktop-only"> wspierają lepsze decyzje.</p>
+        </div>
+        <div class="project-controls" id="project-controls" hidden>
+          <div class="filter-list" id="filter-list" aria-label="Filtruj projekty"></div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="project-search" type="search" placeholder="Szukaj projektu..." aria-label="Szukaj projektu">
+            <kbd>⌘ K</kbd>
+          </label>
+        </div>
+        <div class="projects-content" id="projects-content" aria-live="polite">
+          <div class="loading-state"><span class="loader"></span> Ładowanie projektów...</div>
+        </div>
+      </section>
+
+      <section class="about-section" id="o-mnie">
+        <div class="page-width about-grid">
+          <div class="about-left">
+            <div class="eyebrow"><span class="section-number">02</span> KIM JESTEM</div>
+            <h2>Dociekliwość<br>to mój <span class="highlight">framework.</span></h2>
+            <div class="about-stamp" aria-hidden="true"><span>DATA<br>→ VALUE</span><b>✳</b></div>
+          </div>
+          <div class="about-right">
+            <p class="about-lead">Cześć, jestem analitykiem danych. Lubię moment, w którym liczby zaczynają opowiadać historię.</p>
+            <p>Pracuję na styku danych i biznesu — od przygotowania i analizy danych, przez czytelne raporty, po wnioski, które pomagają działać pewniej. W moim warsztacie znajdziesz m.in. Power BI, SQL i JasperReports.</p>
+            <div class="skill-list"><span>ANALIZA</span><span>WIZUALIZACJA</span><span>RAPORTOWANIE</span><span>STORYTELLING</span></div>
+            <a class="text-link" href="#kontakt">Masz ciekawy problem? <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section page-width" id="kontakt">
+        <div class="eyebrow"><span class="section-number">03</span> NASTĘPNY KROK</div>
+        <div class="contact-row">
+          <h2>Porozmawiajmy<br>o <span class="highlight">danych.</span></h2>
+          <div class="contact-side">
+            <p>Masz projekt, pytanie albo pomysł na współpracę? Napisz — chętnie porozmawiam.</p>
+            <a class="button button-primary contact-email" href="https://github.com/vabastian" target="_blank" rel="noopener noreferrer">Odwiedź mój GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">d.</span><span>data<span class="brand-light">folio</span></span></a>
+      <span>Portfolio analityka danych</span>
+      <span>© <span id="current-year"></span> — Zbudowane z ciekawości <b>✳</b></span>
+    </footer>
+  </body>
+</html>
