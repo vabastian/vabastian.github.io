@@ -49,7 +49,7 @@ h1, h2, p { margin-top: 0; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 21px; }
 .profile-link { min-height: 36px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid #354037; border-radius: 4px; padding: 8px 10px; color: #d3dbd3; font-size: 10px; font-weight: 600; transition: border-color .2s, color .2s, background .2s, transform .2s; }
 .profile-link[href]:hover { transform: translateY(-2px); border-color: #708451; background: #c5f36b0b; color: var(--accent); }
-.profile-link svg { width: 15px; height: 15px; flex: 0 0 auto; fill: currentColor; }
+.profile-link svg { display: block; width: 16px; height: 16px; max-width: 16px; max-height: 16px; flex: 0 0 16px; fill: currentColor; }
 .profile-link svg path { fill: currentColor; }
 .profile-link[aria-label^="CV"] svg, .profile-link[aria-label^="CV"] svg path { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; }
 .profile-link b { margin-left: 2px; color: var(--accent); font-size: 12px; }
