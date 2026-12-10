@@ -1,3 +1,40 @@
 {
-  "categories": []
+  "categories": [
+    {
+      "name": "Automatyzacja",
+      "projects": [
+        {
+          "title": "Automatyzacja deklaracji SENT",
+          "description": "Narzędzie VBA generuje pliki XML i dokumenty PDF, ograniczając ryzyko błędów manualnych i skracając czas przygotowania deklaracji o 70%.",
+          "type": "AUTOMATYZACJA PROCESU",
+          "featured": true,
+          "tools": ["Excel VBA", "XML", "PDF"]
+        },
+        {
+          "title": "Cyfrowy obieg zadań i informacji",
+          "description": "Chmurowy system do zarządzania zadaniami i przepływem informacji w dziale operacyjnym — mniej chaosu mailowego, sprawniejszy obieg danych.",
+          "type": "WORKFLOW",
+          "tools": ["Power Automate", "Microsoft Lists"]
+        }
+      ]
+    },
+    {
+      "name": "Narzędzia analityczne",
+      "projects": [
+        {
+          "title": "Mapowanie schematów Oracle i generator SQL",
+          "description": "Aplikacja desktopowa wizualizuje relacje tabel Oracle, wyszukuje powiązania kolumn i przyspiesza tworzenie złożonych zapytań analitycznych.",
+          "type": "NARZĘDZIE ANALITYCZNE",
+          "featured": true,
+          "tools": ["Python", "Oracle SQL"]
+        },
+        {
+          "title": "Audyt i administracja środowiskiem BI",
+          "description": "Narzędzie korzystające z REST API JasperReports Server do audytu repozytorium i harmonogramów, masowej edycji odbiorców oraz porządkowania zasobów.",
+          "type": "BI / AUTOMATYZACJA",
+          "tools": ["Python", "REST API", "JasperReports Server"]
+        }
+      ]
+    }
+  ]
 }

@@ -147,12 +147,12 @@ function projectCard(project) {
         <h3>${escapeHtml(project.title)}</h3>
         <p>${escapeHtml(project.description)}</p>
         <div class="project-tools">${tools.map((tool) => `<span>${escapeHtml(tool)}</span>`).join("")}</div>
-        <div class="project-footer">
+        ${links.length ? `<div class="project-footer">
           <div class="project-links">${links.map((link) =>
             `<a href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label || "Zobacz")} <span>↗</span></a>`
           ).join("")}</div>
           <span class="project-arrow" aria-hidden="true">↗</span>
-        </div>
+        </div>` : ""}
       </div>
     </article>`;
 }
